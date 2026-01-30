@@ -1,6 +1,6 @@
 # The Kaelion Correspondence: Connecting Scrambling Dynamics to Black Hole Entropy Corrections
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18424634.svg)](https://doi.org/10.5281/zenodo.18424634)
 
 **Author:** Erick Francisco Pérez Eugenio  
 **ORCID:** [0009-0006-3228-4847](https://orcid.org/0009-0006-3228-4847)  
